@@ -1,0 +1,11 @@
+cat <<EOF > .gitignore
+gurobi1103/
+gurobi.lic
+*.tar.gz
+fuji_dataset/
+__pycache__/
+Anvi/
+conda_envs/
+*.gif
+*.mp4
+EOF
